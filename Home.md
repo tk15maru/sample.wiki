@@ -1,1 +1,2 @@
-<font color="Red">テキスト</font>
+~~テキスト~~<br>
+<span style="color: green"> Some green text </span>
